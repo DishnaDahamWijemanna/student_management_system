@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.control.cell.PropertyValueFactory?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.shape.Rectangle?>
+
+<AnchorPane prefHeight="680.0" prefWidth="880.0" styleClass="root-pane" stylesheets="@app.css" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controllers.ReturnBookPageController">
+   <children>
+      <Label layoutX="36.0" layoutY="26.0" styleClass="page-title" text="Return Book" />
+      <Label layoutX="36.0" layoutY="62.0" styleClass="form-subtitle" text="Search and select the borrowed book" />
+
+      <TextField fx:id="txtSearch" layoutX="36.0" layoutY="100.0" prefWidth="400.0" promptText="Search by member or book title" styleClass="input-field" />
+      <TableView fx:id="tblBorrowed" layoutX="36.0" layoutY="156.0" prefHeight="220.0" prefWidth="808.0">
+         <columns>
+            <TableColumn fx:id="colMemberId" prefWidth="100.0" text="Member ID">
+               <cellValueFactory><PropertyValueFactory property="memberId" /></cellValueFactory>
+            </TableColumn>
+            <TableColumn fx:id="colMember" prefWidth="170.0" text="Member">
+               <cellValueFactory><PropertyValueFactory property="memberName" /></cellValueFactory>
+            </TableColumn>
+            <TableColumn fx:id="colBook" prefWidth="220.0" text="Book Title">
+               <cellValueFactory><PropertyValueFactory property="bookTitle" /></cellValueFactory>
+            </TableColumn>
+            <TableColumn fx:id="colIssueDate" prefWidth="120.0" text="Borrowed Date">
+               <cellValueFactory><PropertyValueFactory property="issueDate" /></cellValueFactory>
+            </TableColumn>
+            <TableColumn fx:id="colDueDate" prefWidth="110.0" text="Due Date">
+               <cellValueFactory><PropertyValueFactory property="dueDate" /></cellValueFactory>
+            </TableColumn>
+            <TableColumn fx:id="colStatus" prefWidth="90.0" text="Status">
+               <cellValueFactory><PropertyValueFactory property="status" /></cellValueFactory>
+            </TableColumn>
+         </columns>
+         <columnResizePolicy><TableView fx:constant="CONSTRAINED_RESIZE_POLICY_FLEX_LAST_COLUMN" /></columnResizePolicy>
+      </TableView>
+
+      <Rectangle height="266.0" layoutX="36.0" layoutY="392.0" styleClass="card" width="808.0" />
+      <Label layoutX="60.0" layoutY="410.0" styleClass="field-label" text="Member" />
+      <Label fx:id="lblMember" layoutX="60.0" layoutY="432.0" prefWidth="235.0" styleClass="detail-value" text="-" />
+      <Label layoutX="320.0" layoutY="410.0" styleClass="field-label" text="Contact" />
+      <Label fx:id="lblContact" layoutX="320.0" layoutY="432.0" prefWidth="235.0" styleClass="detail-value" text="-" />
+      <Label layoutX="580.0" layoutY="410.0" styleClass="field-label" text="Book" />
+      <Label fx:id="lblBook" layoutX="580.0" layoutY="432.0" prefWidth="235.0" styleClass="detail-value" text="-" />
+      <Label layoutX="60.0" layoutY="474.0" styleClass="field-label" text="Borrowed Date" />
+      <Label fx:id="lblBorrowedDate" layoutX="60.0" layoutY="496.0" prefWidth="235.0" styleClass="detail-value" text="-" />
+      <Label layoutX="320.0" layoutY="474.0" styleClass="field-label" text="Due Date" />
+      <Label fx:id="lblDueDate" layoutX="320.0" layoutY="496.0" prefWidth="235.0" styleClass="detail-value" text="-" />
+      <Label layoutX="580.0" layoutY="474.0" styleClass="field-label" text="Status" />
+      <Label fx:id="lblStatus" layoutX="580.0" layoutY="496.0" prefWidth="235.0" styleClass="detail-value" text="-" />
+      <Label layoutX="60.0" layoutY="536.0" styleClass="field-label" text="Return Date" />
+      <DatePicker fx:id="dpReturnDate" editable="false" layoutX="60.0" layoutY="560.0" prefWidth="240.0" styleClass="combo-field" />
+      <Button fx:id="btnReturnBook" layoutX="320.0" layoutY="559.0" mnemonicParsing="false" onAction="#btnReturnBookOnAction" prefWidth="220.0" styleClass="primary-button" text="Return Book" />
+   </children>
+</AnchorPane>

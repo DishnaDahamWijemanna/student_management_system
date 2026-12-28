@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.shape.Rectangle?>
+
+<AnchorPane prefHeight="680.0" prefWidth="880.0" styleClass="root-pane" stylesheets="@app.css" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controllers.IssueBookPageController">
+   <children>
+      <Label layoutX="36.0" layoutY="26.0" styleClass="page-title" text="Issue Book" />
+      <Label layoutX="36.0" layoutY="62.0" styleClass="form-subtitle" text="Lend a book to a member" />
+
+      <Rectangle height="306.0" layoutX="36.0" layoutY="104.0" styleClass="card" width="808.0" />
+      <Label layoutX="66.0" layoutY="126.0" styleClass="field-label" text="Select Member" />
+      <ComboBox fx:id="cmbMember" layoutX="66.0" layoutY="150.0" prefWidth="358.0" promptText="Select a member" styleClass="combo-field" />
+      <Label layoutX="456.0" layoutY="126.0" styleClass="field-label" text="Select Book" />
+      <ComboBox fx:id="cmbBook" layoutX="456.0" layoutY="150.0" prefWidth="358.0" promptText="Select a book" styleClass="combo-field" />
+      <Label layoutX="66.0" layoutY="210.0" styleClass="field-label" text="Issue Date" />
+      <DatePicker fx:id="dpIssueDate" editable="false" layoutX="66.0" layoutY="234.0" prefWidth="358.0" styleClass="combo-field" />
+      <Label layoutX="456.0" layoutY="210.0" styleClass="field-label" text="Due Date" />
+      <DatePicker fx:id="dpDueDate" editable="false" layoutX="456.0" layoutY="234.0" prefWidth="358.0" styleClass="combo-field" />
+      <Label fx:id="lblError" layoutX="66.0" layoutY="290.0" prefWidth="748.0" styleClass="error-label" visible="false" wrapText="true" />
+      <Button fx:id="btnIssueBook" layoutX="66.0" layoutY="342.0" mnemonicParsing="false" onAction="#btnIssueBookOnAction" prefWidth="220.0" styleClass="primary-button" text="Issue Book" />
+   </children>
+</AnchorPane>
