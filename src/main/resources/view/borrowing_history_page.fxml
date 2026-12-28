@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.cell.PropertyValueFactory?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="680.0" prefWidth="880.0" styleClass="root-pane" stylesheets="@app.css" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controllers.BorrowingHistoryPageController">
+   <children>
+      <Label layoutX="36.0" layoutY="26.0" styleClass="page-title" text="Borrowing History" />
+      <Label layoutX="36.0" layoutY="62.0" styleClass="form-subtitle" text="All borrowed and returned books" />
+
+      <TableView fx:id="tblHistory" layoutX="36.0" layoutY="104.0" prefHeight="542.0" prefWidth="808.0">
+         <columns>
+            <TableColumn fx:id="colMemberId" prefWidth="110.0" text="Member ID">
+               <cellValueFactory><PropertyValueFactory property="memberId" /></cellValueFactory>
+            </TableColumn>
+            <TableColumn fx:id="colBook" prefWidth="240.0" text="Book Title">
+               <cellValueFactory><PropertyValueFactory property="bookTitle" /></cellValueFactory>
+            </TableColumn>
+            <TableColumn fx:id="colIssueDate" prefWidth="115.0" text="Issue Date">
+               <cellValueFactory><PropertyValueFactory property="issueDate" /></cellValueFactory>
+            </TableColumn>
+            <TableColumn fx:id="colDueDate" prefWidth="115.0" text="Due Date">
+               <cellValueFactory><PropertyValueFactory property="dueDate" /></cellValueFactory>
+            </TableColumn>
+            <TableColumn fx:id="colReturnDate" prefWidth="115.0" text="Return Date">
+               <cellValueFactory><PropertyValueFactory property="returnDateText" /></cellValueFactory>
+            </TableColumn>
+            <TableColumn fx:id="colStatus" prefWidth="110.0" text="Status">
+               <cellValueFactory><PropertyValueFactory property="status" /></cellValueFactory>
+            </TableColumn>
+         </columns>
+         <columnResizePolicy><TableView fx:constant="CONSTRAINED_RESIZE_POLICY_FLEX_LAST_COLUMN" /></columnResizePolicy>
+      </TableView>
+   </children>
+</AnchorPane>

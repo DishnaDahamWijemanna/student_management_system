@@ -1,0 +1,130 @@
+/* ===== Colours taken from the logo ===== */
+.root-pane {
+    -navy: #1e3a5f;
+    -navy-dark: #152a45;
+    -gold: #c9a227;
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+    -fx-background-color: #f7f8fb;
+}
+
+/* ===== Left side (photo + branding) ===== */
+.hero-overlay {
+    -fx-fill: linear-gradient(to bottom, rgba(30, 58, 95, 0.72), rgba(21, 42, 69, 0.92));
+}
+
+.hero-title {
+    -fx-text-fill: white;
+    -fx-font-size: 26px;
+    -fx-font-weight: bold;
+}
+
+.hero-divider {
+    -fx-fill: -gold;
+    -fx-arc-width: 4;
+    -fx-arc-height: 4;
+}
+
+.hero-subtitle {
+    -fx-text-fill: rgba(255, 255, 255, 0.8);
+    -fx-font-size: 14px;
+}
+
+/* ===== Right side (form) ===== */
+.form-title {
+    -fx-text-fill: -navy;
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+}
+
+.form-subtitle {
+    -fx-text-fill: #6b7280;
+    -fx-font-size: 14px;
+}
+
+.field-label {
+    -fx-text-fill: #374151;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+}
+
+.input-field {
+    -fx-pref-height: 42px;
+    -fx-font-size: 14px;
+    -fx-background-color: white;
+    -fx-background-radius: 8;
+    -fx-border-color: #d1d5db;
+    -fx-border-radius: 8;
+    -fx-border-width: 1;
+    -fx-padding: 0 12 0 12;
+    -fx-prompt-text-fill: #9ca3af;
+}
+
+.input-field:focused {
+    -fx-border-color: -navy;
+    -fx-border-width: 2;
+    -fx-effect: dropshadow(gaussian, rgba(30, 58, 95, 0.18), 8, 0, 0, 0);
+}
+
+.input-field.error {
+    -fx-border-color: #dc2626;
+}
+
+.forgot-link {
+    -fx-text-fill: -navy;
+    -fx-font-size: 13px;
+    -fx-border-color: transparent;
+    -fx-padding: 0;
+}
+
+.forgot-link:hover {
+    -fx-text-fill: -gold;
+    -fx-underline: true;
+}
+
+.error-label {
+    -fx-text-fill: #dc2626;
+    -fx-font-size: 13px;
+    -fx-background-color: #fef2f2;
+    -fx-background-radius: 6;
+    -fx-padding: 8 10 8 10;
+}
+
+.primary-button {
+    -fx-pref-height: 44px;
+    -fx-background-color: -navy;
+    -fx-background-radius: 8;
+    -fx-text-fill: white;
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+}
+
+.primary-button:hover {
+    -fx-background-color: -navy-dark;
+    -fx-effect: dropshadow(gaussian, rgba(30, 58, 95, 0.35), 12, 0, 0, 4);
+}
+
+.primary-button:pressed {
+    -fx-background-color: -gold;
+}
+
+.secondary-button {
+    -fx-pref-height: 44px;
+    -fx-background-color: white;
+    -fx-background-radius: 8;
+    -fx-border-color: #d1d5db;
+    -fx-border-radius: 8;
+    -fx-text-fill: -navy;
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+}
+
+.secondary-button:hover {
+    -fx-background-color: #eef1f6;
+}
+
+.footer-text {
+    -fx-text-fill: #9ca3af;
+    -fx-font-size: 12px;
+}

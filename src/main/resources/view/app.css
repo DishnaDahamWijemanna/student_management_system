@@ -1,0 +1,155 @@
+/* Shared style for every page after login. Colours, inputs and buttons come from the login page. */
+@import "login_page.css";
+
+/* ===== Sidebar ===== */
+.sidebar {
+    -fx-fill: -navy;
+}
+
+.sidebar-title {
+    -fx-text-fill: white;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+}
+
+.nav-button {
+    -fx-pref-height: 42px;
+    -fx-alignment: center-left;
+    -fx-padding: 0 0 0 18;
+    -fx-background-color: transparent;
+    -fx-background-radius: 8;
+    -fx-text-fill: rgba(255, 255, 255, 0.85);
+    -fx-font-size: 14px;
+    -fx-cursor: hand;
+}
+
+.nav-button:hover {
+    -fx-background-color: rgba(255, 255, 255, 0.10);
+}
+
+.nav-button.active {
+    -fx-background-color: -gold;
+    -fx-text-fill: -navy-dark;
+    -fx-font-weight: bold;
+}
+
+/* ===== Pages ===== */
+.page-title {
+    -fx-text-fill: -navy;
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+}
+
+.card {
+    -fx-fill: white;
+    -fx-stroke: #e5e7eb;
+    -fx-arc-width: 20;
+    -fx-arc-height: 20;
+}
+
+.card-label {
+    -fx-text-fill: #6b7280;
+    -fx-font-size: 13px;
+}
+
+.card-number {
+    -fx-text-fill: -navy;
+    -fx-font-size: 34px;
+    -fx-font-weight: bold;
+}
+
+.card-number.danger {
+    -fx-text-fill: #dc2626;
+}
+
+.detail-value {
+    -fx-text-fill: #111827;
+    -fx-font-size: 14px;
+}
+
+.danger-button {
+    -fx-pref-height: 44px;
+    -fx-background-color: #dc2626;
+    -fx-background-radius: 8;
+    -fx-text-fill: white;
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+}
+
+.danger-button:hover {
+    -fx-background-color: #b91c1c;
+}
+
+.input-field:disabled {
+    -fx-background-color: #eef1f6;
+    -fx-opacity: 0.8;
+}
+
+/* ===== ComboBox and DatePicker ===== */
+.combo-field {
+    -fx-pref-height: 42px;
+    -fx-font-size: 14px;
+    -fx-background-color: white;
+    -fx-background-radius: 8;
+    -fx-border-color: #d1d5db;
+    -fx-border-radius: 8;
+}
+
+.combo-field:focused {
+    -fx-border-color: -navy;
+}
+
+.combo-field > .text-field,
+.combo-field > .arrow-button {
+    -fx-background-color: transparent;
+}
+
+/* ===== Tables ===== */
+.table-view {
+    -fx-font-size: 13px;
+    -fx-background-color: white;
+    -fx-border-color: #e5e7eb;
+    -fx-selection-bar: #dbe4f0;
+    -fx-selection-bar-non-focused: #dbe4f0;
+    -fx-selection-bar-text: #111827;
+}
+
+.table-view .column-header-background,
+.table-view .column-header,
+.table-view .filler {
+    -fx-background-color: -navy;
+    -fx-size: 38px;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-alignment: center-left;
+    -fx-padding: 0 0 0 8;
+}
+
+.table-row-cell {
+    -fx-cell-size: 38px;
+}
+
+.table-cell {
+    -fx-alignment: center-left;
+    -fx-padding: 0 0 0 10;
+}
+
+/* ===== Borrowing status ===== */
+.status-borrowed, .table-cell.status-borrowed {
+    -fx-text-fill: #1d4ed8;
+    -fx-font-weight: bold;
+}
+
+.status-returned, .table-cell.status-returned {
+    -fx-text-fill: #15803d;
+    -fx-font-weight: bold;
+}
+
+.status-overdue, .table-cell.status-overdue {
+    -fx-text-fill: #dc2626;
+    -fx-font-weight: bold;
+}
